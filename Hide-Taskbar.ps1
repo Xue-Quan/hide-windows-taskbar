@@ -1,4 +1,4 @@
-# Hide-Taskbar.ps1
+﻿# Hide-Taskbar.ps1
 # Hide the Windows taskbar AND install itself into the Windows Startup folder,
 # so the taskbar stays hidden after every reboot until you restore it manually.
 # 隐藏 Windows 任务栏，并把自己装进 Windows 启动文件夹，实现开机自动隐藏。
